@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajasthan Outfits | ReetRiwaaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#faf6ef] text-[#3a2e1f] font-sans">
+  <header class="bg-[#e5d4b1] py-4 shadow-md flex justify-between items-center px-8">
+    <h1 class="text-2xl font-bold">Rajasthan Collection</h1>
+    <button onclick="goToCart()" class="relative bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+      🛒 Cart (<span class="cart-count">0</span>)
+    </button>
+  </header>
+
+  <section class="max-w-6xl mx-auto py-12">
+    <h2 class="text-3xl font-bold mb-6 text-center">Traditional Outfits of Rajasthan</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRns1HGWQZFBUXB3AVYt90DNeeSviC7GTxCDMuTlh-hfj3fT3FZWLFHoUHuU9PQ"
+        class="w-full h-64 object-cover rounded" alt="Angrakha Kurta">
+   
+        <h3 class="font-bold text-lg">Angrakha Kurta</h3>
+        <p class="text-orange-600 mb-2">₹1699</p>
+        <button onclick="addToCart('Angrakha Kurta',1699)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg5rT6qprj_1a3tIDEBJcdOfzutDJ5w3ITkYg4pMAm6afbORL3-rcUoL-BMdBt"
+        class="w-full h-64 object-cover rounded" alt="Rajasthani Lehenga">
+   
+        <h3 class="font-bold text-lg">Rajasthani Lehenga</h3>
+        <p class="text-orange-600 mb-2">₹2299</p>
+        <button onclick="addToCart('Rajasthani Lehenga',2299)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-y-ycuJ_VByYK5a1-56-NC6B-ZMRUdJjqNhKxjH_pQQa484V2Y3ZwCtmNozS"
+        class="w-full h-64 object-cover rounded" alt="Jodhpuri Suit">
+   
+        <h3 class="font-bold text-lg">Jodhpuri Suit</h3>
+        <p class="text-orange-600 mb-2">₹2599</p>
+        <button onclick="addToCart('Jodhpuri Suit',2599)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv5vGYIrhNa1a4w34-t6ULWLbZcUMqhGWZJyQ0OHVI1fRA_Mhp7s3Y3625dzjj"
+        class="w-full h-64 object-cover rounded" alt="Rajasthani Mojari">
+   
+        <h3 class="font-bold text-lg">Rajasthani Mojari</h3>
+        <p class="text-orange-600 mb-2">₹899</p>
+        <button onclick="addToCart('Rajasthani Mojari',899)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT41qsYaa9zkQXbA1wn2fDPXSEKLJZk9uaGE2Lo8FExgGJoLlWcfhngqlANbrmC"
+     class="w-full h-64 object-cover rounded" alt="Bandhej Dupatta">
+
+        <h3 class="font-bold text-lg">Bandhej Dupatta</h3>
+        <p class="text-orange-600 mb-2">₹1199</p>
+        <button onclick="addToCart('Bandhej Dupatta',1199)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="finalscript.js"></script>
+</body>
+</html>

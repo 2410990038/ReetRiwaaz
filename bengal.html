@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bengal Outfits | ReetRiwaaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#faf6ef] text-[#3a2e1f] font-sans">
+  <header class="bg-[#e5d4b1] py-4 shadow-md flex justify-between items-center px-8">
+    <h1 class="text-2xl font-bold">Bengal Collection</h1>
+    <button onclick="goToCart()" class="relative bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+      🛒 Cart (<span class="cart-count">0</span>)
+    </button>
+  </header>
+
+  <section class="max-w-6xl mx-auto py-12">
+    <h2 class="text-3xl font-bold mb-6 text-center">Traditional Outfits of Bengal</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS4SFO4SFwP2amqrZ_9scSdgSQ66QOeUo2Gp_-57zvmkpLpKi1vrywC-Yaa3Px"
+     class="w-full h-64 object-cover rounded" alt="Tant Saree">
+
+        <h3 class="font-bold text-lg">Tant Saree</h3>
+        <p class="text-orange-600 mb-2">₹1899</p>
+        <button onclick="addToCart('Tant Saree',1899)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRv7HuFyVffKukxfnuQ7jBfIH6AQTyHa8E6SRztNI9ZOJdehwvq1sHkvz1nO5x1"
+     class="w-full h-64 object-cover rounded" alt="Dhoti Kurta">
+
+        <h3 class="font-bold text-lg">Dhoti Kurta</h3>
+        <p class="text-orange-600 mb-2">₹1499</p>
+        <button onclick="addToCart('Dhoti Kurta',1499)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqIhECoHzYV1t4ymh_7FpbIeiqqsQOJwGzwBpc0JfMFdX_hNMnr6NTvEHg-W13"
+     class="w-full h-64 object-cover rounded" alt="Kantha Stitch Kurti">
+
+        <h3 class="font-bold text-lg">Kantha Stitch Kurti</h3>
+        <p class="text-orange-600 mb-2">₹1699</p>
+        <button onclick="addToCart('Kantha Stitch Kurti',1699)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd_cdjpnLN-JZj2-My1vISCzfh3JaFsS18MHGgY2IPgv_aa9VEzNGN1LC5zYxC"
+     class="w-full h-64 object-cover rounded" alt="Bengali Blouse">
+
+        <h3 class="font-bold text-lg">Bengali Blouse</h3>
+        <p class="text-orange-600 mb-2">₹999</p>
+        <button onclick="addToCart('Bengali Blouse',999)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcuUps6mCO9OZgVDehyBm5nvGSRBz38FmGtaHU6nJAyocbC1hWoiJACD32MiS2"
+     class="w-full h-64 object-cover rounded" alt="Mukut (Crown)">
+
+        <h3 class="font-bold text-lg">Mukut (Crown)</h3>
+        <p class="text-orange-600 mb-2">₹599</p>
+        <button onclick="addToCart('Mukut',599)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="finalscript.js"></script>
+</body>
+</html>

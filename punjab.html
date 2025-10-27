@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punjab Outfits | ReetRiwaaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#faf6ef] text-[#3a2e1f] font-sans">
+  <header class="bg-[#e5d4b1] py-4 shadow-md flex justify-between items-center px-8">
+    <h1 class="text-2xl font-bold">Punjab Collection</h1>
+    <button onclick="goToCart()" class="relative bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">
+      🛒 Cart (<span class="cart-count">0</span>)
+    </button>
+  </header>
+
+  <section class="max-w-6xl mx-auto py-12">
+    <h2 class="text-3xl font-bold mb-6 text-center">Traditional Outfits of Punjab</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://www.theamritsaristore.com/cdn/shop/files/Gemini_Generated_Image_45x7lz45x7lz45x7.png?v=1756460210&width=1445"
+     class="w-full h-64 object-cover rounded" alt="Kurta Pajama">
+
+        <h3 class="font-bold text-lg">Kurta Pajama</h3>
+        <p class="text-orange-600 mb-2">₹1499</p>
+        <button onclick="addToCart('Kurta Pajama',1499)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcSBaITTf9-z-ULW77Ogrfea8EdW5X18pnXhUblXTQ1ZJA1E-KHIJcrCGIR9t8DGscT5lJJEBY1_WE_T-wfBzl9MpLtT0oNvbRIWVkrtRdVbbMSQzus"
+     class="w-full h-64 object-cover rounded" alt="Turban">
+
+        <h3 class="font-bold text-lg">Turban</h3>
+        <p class="text-orange-600 mb-2">₹799</p>
+        <button onclick="addToCart('Turban',799)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTcJtsqSN-QGdLKv_LF5RnymWcZAR-fR7eNy6_WXSaPyUXUMknDGQMzvXbCk-cPOoQyIJAWH-e_AooLndywA6ZsaAz18MHOwA89eMFv6hqf1kaZGfg"
+     class="w-full h-64 object-cover rounded" alt="Salwar Suit">
+
+        <h3 class="font-bold text-lg">Salwar Suit</h3>
+        <p class="text-orange-600 mb-2">₹1899</p>
+        <button onclick="addToCart('Salwar Suit',1899)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTF8L4m-7sfNT2CwcAJGIIWi47aqGaESyXBX46XyUGUig90p9ippQNd0mOiV3y00Ol85AI312N4d-yB7YoClWFDuCaeqiXPLun2hKQGq9ZiZve7EMo"
+     class="w-full h-64 object-cover rounded" alt="Punjabi Jutti">
+
+        <h3 class="font-bold text-lg">Punjabi Jutti</h3>
+        <p class="text-orange-600 mb-2">₹999</p>
+        <button onclick="addToCart('Punjabi Jutti',999)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow">
+        <img src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTiT_jG49tK6kMt_tM8yN4b_ptRJ8-pO0V6neOhWDaLsz489NQOxnFfmYzITQeMcsfCTE3qJhIt0jL68D7wzOukfEySKn25wcILSvQuP1QJsZLWssM"
+     class="w-full h-64 object-cover rounded" alt="Phulkari Dupatta">
+
+        <h3 class="font-bold text-lg">Phulkari Dupatta</h3>
+        <p class="text-orange-600 mb-2">₹1299</p>
+        <button onclick="addToCart('Phulkari Dupatta',1299)" class="bg-orange-500 text-white px-3 py-2 rounded">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="finalscript.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cultural Outfits - ReetRiwaaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .click-effect:active {
+      transform: scale(0.95);
+      transition: transform 0.1s;
+    }
+  </style>
+</head>
+<body class="bg-[#fdfbe8] text-gray-900 font-serif">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-8 py-4 bg-[#f0f0d9] shadow-md sticky top-0 z-50">
+    <h1 class="text-2xl font-bold">ReetRiwaaz</h1>
+    <nav class="space-x-6 hidden md:flex">
+      <a href="index.html" class="hover:text-orange-600">Home</a>
+      <a href="shop-by-category.html" class="hover:text-orange-600">Categories</a>
+      <a href="shop-by-occasion.html" class="hover:text-orange-600">Occasions</a>
+      <a href="#" class="text-orange-600 font-semibold">Cultural</a>
+      <a href="#" class="hover:text-orange-600">AI Stylist</a>
+    </nav>
+    <button onclick="openCart()" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-gradient-to-b from-gray-100 to-gray-300">
+    <h2 class="text-5xl font-extrabold mb-4">Cultural Outfits Collection</h2>
+    <p class="max-w-2xl mx-auto text-lg text-gray-700">
+      Explore the timeless elegance of India's diverse cultures — traditional wear that tells a story of heritage and pride.
+    </p>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="px-8 py-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+
+    <!-- 1. Punjabi Patiala Suit -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0594/7271/1871/products/patiala-suit.webp?v=1685108121" 
+           alt="Punjabi Patiala Suit" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">Punjabi Patiala Suit</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹4,999</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('Punjabi Patiala Suit', 4999)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 2. Punjabi Kurta Pajama for Men -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0549/0113/5878/products/punjabi-men-kurta.webp?v=1665123000" 
+           alt="Punjabi Kurta Pajama for Men" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">Punjabi Kurta Pajama</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹3,999</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('Punjabi Kurta Pajama', 3999)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 3. Bengali Saree -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0654/3818/5367/files/bengali-saree.jpg?v=1698212109" 
+           alt="Bengali Saree" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">Bengali Saree</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹6,499</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('Bengali Saree', 6499)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 4. Bengali Dhoti Kurta -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0532/6365/1184/files/bengali-dhoti-kurta.jpg?v=1699508822" 
+           alt="Bengali Dhoti Kurta" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">Bengali Dhoti Kurta</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹5,499</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('Bengali Dhoti Kurta', 5499)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 5. Rajasthani Ghagra Choli -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0667/0131/2944/files/rajasthani-ghagra-choli.webp?v=1699424175" 
+           alt="Rajasthani Ghagra Choli" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">Rajasthani Ghagra Choli</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹7,499</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('Rajasthani Ghagra Choli', 7499)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 6. Rajasthani Angrakha Kurta -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0674/7847/9907/files/rajasthani-angrakha-kurta.jpg?v=1700585900" 
+           alt="Rajasthani Angrakha Kurta" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">Rajasthani Angrakha Kurta</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹4,999</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('Rajasthani Angrakha Kurta', 4999)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 7. South Indian Silk Saree -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0341/4062/2343/files/south-indian-silk-saree.webp?v=1698672878" 
+           alt="South Indian Silk Saree" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">South Indian Silk Saree</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹8,999</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('South Indian Silk Saree', 8999)">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- 8. South Indian Veshti Set -->
+    <div class="bg-[#f0f0d9] rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition click-effect">
+      <img src="https://cdn.shopify.com/s/files/1/0365/8685/0014/files/south-indian-veshti.webp?v=1699435548" 
+           alt="South Indian Veshti Set" class="w-full h-72 object-cover">
+      <div class="p-5 text-center">
+        <h3 class="text-lg font-bold mb-1">South Indian Veshti Set</h3>
+        <p class="text-orange-600 font-semibold mb-3">₹4,299</p>
+        <button class="bg-orange-500 text-white px-5 py-2 rounded-lg hover:bg-orange-600"
+                onclick="addToCart('South Indian Veshti Set', 4299)">Add to Cart</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Back Button -->
+  <div class="text-center mb-20">
+    <a href="shop-by-category.html" class="bg-orange-500 text-white px-6 py-3 rounded-full hover:bg-orange-600 font-semibold shadow-md">
+      ← Back to Categories
+    </a>
+  </div>
+
+  <!-- CART POPUP -->
+  <div id="cartPopup" class="fixed top-0 right-0 w-80 h-full bg-[#fffef8] shadow-2xl border-l border-gray-300 p-5 transform translate-x-full transition-transform duration-300 z-50">
+    <h3 class="text-2xl font-bold mb-4 text-center">🛒 Your Cart</h3>
+    <ul id="cartItems" class="space-y-3 overflow-y-auto h-4/5"></ul>
+    <div class="text-center mt-4 border-t pt-4">
+      <p class="font-semibold text-lg mb-2">Total: ₹<span id="cartTotal">0</span></p>
+      <button onclick="checkout()" class="bg-orange-500 text-white px-6 py-2 rounded-lg hover:bg-orange-600">Checkout</button>
+      <button onclick="closeCart()" class="ml-2 bg-gray-400 text-white px-4 py-2 rounded-lg hover:bg-gray-500">Close</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-[#f0f0d9] text-center py-6 mt-10 border-t border-gray-300">
+    <p class="text-gray-700">&copy; 2025 ReetRiwaaz | Celebrating Tradition with Modern Elegance</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    function updateCartDisplay() {
+      document.getElementById("cartCount").textContent = cart.length;
+      document.getElementById("cartItems").innerHTML = cart.map((item, index) => `
+        <li class="flex justify-between items-center bg-[#f0f0d9] p-3 rounded-lg">
+          <span>${item.name}</span>
+          <span>₹${item.price}</span>
+          <button onclick="removeFromCart(${index})" class="text-red-600 font-bold ml-2">✖</button>
+        </li>
+      `).join("");
+      const total = cart.reduce((sum, item) => sum + item.price, 0);
+      document.getElementById("cartTotal").textContent = total;
+      localStorage.setItem("cart", JSON.stringify(cart));
+    }
+
+    function addToCart(name, price) {
+      cart.push({ name, price });
+      updateCartDisplay();
+      alert(name + " added to cart!");
+    }
+
+    function removeFromCart(index) {
+      cart.splice(index, 1);
+      updateCartDisplay();
+    }
+
+    function openCart() {
+      document.getElementById("cartPopup").classList.remove("translate-x-full");
+      updateCartDisplay();
+    }
+
+    function closeCart() {
+      document.getElementById("cartPopup").classList.add("translate-x-full");
+    }
+
+    function checkout() {
+      if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+      }
+      alert("Thank you for shopping with ReetRiwaaz!");
+      cart = [];
+      updateCartDisplay();
+    }
+
+    updateCartDisplay();
+  </script>
+</body>
+</html>

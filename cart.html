@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | ReetRiwaaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#faf6ef] text-[#3a2e1f] font-sans">
+
+  <header class="bg-[#e5d4b1] py-4 shadow-md">
+    <div class="flex justify-between items-center px-8">
+      <h1 class="text-2xl font-bold">ReetRiwaaz</h1>
+      <a href="index.html" class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600">← Back</a>
+    </div>
+  </header>
+
+  <section class="max-w-4xl mx-auto py-12">
+    <h2 class="text-3xl font-bold mb-6 text-center">Your Cart 🛒</h2>
+    <div id="cartItems" class="space-y-4"></div>
+    <div id="emptyMsg" class="text-center text-gray-600"></div>
+  </section>
+
+  <script>
+    const cart = JSON.parse(localStorage.getItem("cart")) || [];
+    const cartItems = document.getElementById("cartItems");
+    const emptyMsg = document.getElementById("emptyMsg");
+
+    if (cart.length === 0) {
+      emptyMsg.textContent = "Your cart is empty.";
+    } else {
+      cartItems.innerHTML = cart.map(
+        (item, i) => `
+        <div class="flex justify-between items-center bg-white p-4 rounded shadow">
+          <div>
+            <h3 class="font-bold">${item.name}</h3>
+            <p class="text-orange-600">${item.price}</p>
+          </div>
+          <button onclick="removeItem(${i})" class="text-red-500 hover:underline">Remove</button>
+        </div>`
+      ).join("");
+    }
+
+    function removeItem(index) {
+      cart.splice(index, 1);
+      localStorage.setItem("cart", JSON.stringify(cart));
+      location.reload();
+    }
+  </script>
+</body>
+</html>

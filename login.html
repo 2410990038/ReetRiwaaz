@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>REETRIWAAZ</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+            display: ['Playfair Display', 'serif']
+          },
+          colors: {
+            chineseorange: '#EB6841',
+            beige: '#fdf2e9',
+            peach: '#fce5d0',
+            lightorange: '#f7c8a1'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gradient-to-r from-beige via-peach to-lightorange">
+
+  <!-- Header -->
+  <header class="flex items-center justify-between px-6 py-4 bg-gradient-to-r from-[#eb6841] to-[#f7a77c] shadow-lg">
+    <div class="flex items-center space-x-3">
+      <h1 class="font-display text-2xl font-bold text-[#fffaf4] tracking-wide">REETRIWAAZ</h1>
+    </div>
+    <div class="flex space-x-5 text-[#fffaf4] text-xl">
+      <i class="fas fa-search cursor-pointer hover:opacity-80"></i>
+      <i class="fas fa-shopping-cart cursor-pointer hover:opacity-80"></i>
+      <i class="fas fa-user cursor-pointer hover:opacity-80"></i>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="flex-grow grid grid-cols-1 md:grid-cols-2 w-full max-w-7xl mx-auto my-8 shadow-xl rounded-xl overflow-hidden bg-[#fff7f2]/70 backdrop-blur-sm">
+
+    <!-- LEFT: Slider -->
+    <div class="relative">
+      <div class="swiper mySwiper w-full h-full">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide"><img src="https://i.pinimg.com/originals/cf/fd/d9/cffdd9ec9642b023552110d56262fb37.jpg" class="w-full h-full object-cover"></div>
+          <div class="swiper-slide"><img src="https://i.pinimg.com/originals/ae/31/21/ae3121d4fd983e1422945f8763084d46.jpg" class="w-full h-full object-cover"></div>
+          <div class="swiper-slide"><img src="https://www.shaadidukaan.com/vogue/wp-content/uploads/2020/04/Embroidered-sharara-suit.jpg" class="w-full h-full object-cover"></div>
+          <div class="swiper-slide"><img src="https://www.aachho.com/cdn/shop/products/Untitleddesign_34_70c5620a-e5b0-4dab-90d0-66e016568e63_400x.png?v=1684508609" class="w-full h-full object-cover"></div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <div class="absolute inset-0 bg-black/30"></div>
+      <h1 class="absolute bottom-6 left-6 font-display text-4xl text-[#fef6eb] drop-shadow-lg">REETRIWAAZ</h1>
+    </div>
+
+    <!-- RIGHT: Forms -->
+    <div class="flex items-center justify-center p-10">
+      <div class="w-full max-w-md">
+
+        <!-- Login Form -->
+        <form id="login-form" class="space-y-5">
+          <h2 class="text-3xl font-display text-chineseorange text-center">Login</h2>
+          <input type="email" placeholder="Email" class="w-full border border-[#e8c1a0] p-3 rounded-lg bg-[#fef6eb] focus:ring-2 focus:ring-chineseorange">
+          <input type="password" placeholder="Password" class="w-full border border-[#e8c1a0] p-3 rounded-lg bg-[#fef6eb] focus:ring-2 focus:ring-chineseorange">
+          <button type="submit" class="w-full bg-gradient-to-r from-chineseorange to-[#f7a77c] text-[#fffaf4] py-3 rounded-lg font-semibold hover:opacity-90 transition">
+            Login
+          </button>
+          <p class="text-center text-sm text-[#8a6e5c]">
+            Don’t have an account?
+            <a href="#" id="show-signup" class="text-chineseorange font-semibold hover:underline">Sign Up</a>
+          </p>
+        </form>
+
+        <!-- Signup Form -->
+        <form id="signup-form" class="space-y-5 hidden">
+          <h2 class="text-3xl font-display text-chineseorange text-center">Sign Up</h2>
+          <input type="text" placeholder="Full Name" class="w-full border border-[#e8c1a0] p-3 rounded-lg bg-[#fef6eb]">
+          <input type="email" placeholder="Email" class="w-full border border-[#e8c1a0] p-3 rounded-lg bg-[#fef6eb]">
+          <input type="password" placeholder="Password" class="w-full border border-[#e8c1a0] p-3 rounded-lg bg-[#fef6eb]">
+          <input type="password" placeholder="Confirm Password" class="w-full border border-[#e8c1a0] p-3 rounded-lg bg-[#fef6eb]">
+          <button type="submit" class="w-full bg-gradient-to-r from-chineseorange to-[#f7a77c] text-[#fffaf4] py-3 rounded-lg font-semibold hover:opacity-90 transition">
+            Sign Up
+          </button>
+          <p class="text-center text-sm text-[#8a6e5c]">
+            Already have an account?
+            <a href="#" id="show-login" class="text-chineseorange font-semibold hover:underline">Login</a>
+          </p>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-[#eb6841] to-[#f7a77c] text-[#fffaf4] p-4 text-center shadow-inner">
+    <p>&copy; 2025 REETRIWAAZ. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- FontAwesome for Icons -->
+  <script src="https://kit.fontawesome.com/6e7b1c1f0d.js" crossorigin="anonymous"></script>
+
+  <!-- Script -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      // Swiper init
+      new Swiper(".mySwiper", {
+        loop: true,
+        autoplay: { delay: 2500, disableOnInteraction: false },
+        pagination: { el: ".swiper-pagination", clickable: true }
+      });
+
+      // Toggle forms
+      const loginForm = document.getElementById("login-form");
+      const signupForm = document.getElementById("signup-form");
+      document.getElementById("show-signup").addEventListener("click", (e) => {
+        e.preventDefault();
+        loginForm.classList.add("hidden");
+        signupForm.classList.remove("hidden");
+      });
+      document.getElementById("show-login").addEventListener("click", (e) => {
+        e.preventDefault();
+        signupForm.classList.add("hidden");
+        loginForm.classList.remove("hidden");
+      });
+    });
+  </script>
+<script src ="script.js"></script>
+</body>
+</html>
